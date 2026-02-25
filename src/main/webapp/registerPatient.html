@@ -1,0 +1,103 @@
+<!-- <link rel="stylesheet" href="style.css">
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Register Patient</title>
+</head>
+<body>
+
+  <div class="container">
+
+    <h2>Patient Registration</h2>
+
+    <form action="/HospitalBackend/RegisterPatientServlet" method="post">
+      <label>Name:</label><br>
+      <input type="text" name="name" required><br><br>
+
+      <label>Age:</label><br>
+      <input type="number" name="age" required><br><br>
+
+      <label>Gender:</label><br>
+      <input type="text" name="gender" required><br><br>
+
+      <label>Contact:</label><br>
+      <input type="text" name="contact" required><br><br>
+
+      <label>Blood Group:</label><br>
+      <input type="text" name="bloodGroup"><br><br>
+
+      <label>Disease / Issue (e.g., Fever, Diabetes):</label><br>
+      <input type="text" name="issue"><br><br>
+
+      <input type="submit" value="Register">
+    </form>
+
+    <br>
+    <a href="index.html"> Back to Home</a>
+  
+  </div>
+
+</body>
+</html>
+-->
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JK Hospital | Register Patient</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="jk-brand">JK Hospital</div>
+
+        <div class="top-links">
+            <a href="index.html">Home</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+    </div>
+
+    <p class="tagline">Patient Registration</p>
+
+    <!-- Card Style Form -->
+    <div class="card">
+
+        <form action="/HospitalBackend/RegisterPatientServlet" method="post">
+
+            <label>Name</label><br>
+            <input type="text" name="name" required><br><br>
+
+            <label>Age</label><br>
+            <input type="number" name="age" required><br><br>
+
+            <label>Gender</label><br>
+            <input type="text" name="gender" required><br><br>
+
+            <label>Contact</label><br>
+            <input type="text" name="contact" required><br><br>
+
+            <label>Blood Group</label><br>
+            <input type="text" name="bloodGroup"><br><br>
+
+            <label>Disease / Issue</label><br>
+            <input type="text" name="issue"><br><br>
+
+            <input type="submit" value="Register Patient">
+
+        </form>
+
+    </div>
+
+    <br>
+    <a href="index.html">← Back to Home</a>
+
+</div>
+
+</body>
+</html>
+
